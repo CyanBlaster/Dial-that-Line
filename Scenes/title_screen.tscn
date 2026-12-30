@@ -1,9 +1,15 @@
 [gd_scene format=3 uid="uid://bc38571j3v7ia"]
 
-[ext_resource type="Script" uid="uid://bgilwbuhlae5n" path="res://Scripts/title_screen.gd" id="1_klylv"]
+[ext_resource type="Script" uid="uid://bgilwbuhlae5n" path="res://Scripts/title_screen.gd" id="1_p3fck"]
+[ext_resource type="Texture2D" uid="uid://c53deurmgpd8a" path="res://Sprites/phone_PNG49006.png" id="2_4gxqj"]
+[ext_resource type="AudioStream" uid="uid://b58q5dhifnknk" path="res://Audio/ringing_phone-mike_koenig-1503628110.mp3" id="3_4gxqj"]
 
-[node name="title screen" type="Node2D" unique_id=1168811158]
-script = ExtResource("1_klylv")
+[sub_resource type="CircleShape2D" id="CircleShape2D_3yf53"]
+radius = 150.16324
+
+[node name="title screen" type="Node2D" unique_id=1168811158 node_paths=PackedStringArray("ring")]
+script = ExtResource("1_p3fck")
+ring = NodePath("AudioStreamPlayer")
 
 [node name="Label" type="Label" parent="." unique_id=296313908]
 offset_left = 306.0
@@ -21,4 +27,19 @@ offset_bottom = 440.0
 theme_override_font_sizes/font_size = 32
 text = "Start Dialing!"
 
+[node name="PhonePng49006" type="Sprite2D" parent="." unique_id=219251308]
+position = Vector2(955, 466)
+scale = Vector2(0.28339687, 0.28339687)
+texture = ExtResource("2_4gxqj")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2124194488]
+stream = ExtResource("3_4gxqj")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1054254726]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1062842326]
+position = Vector2(954, 465)
+shape = SubResource("CircleShape2D_3yf53")
+
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
