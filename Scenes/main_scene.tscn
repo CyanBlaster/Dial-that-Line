@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://c6q7mxilhul7n"]
+
+[ext_resource type="Script" uid="uid://bgh4g2uvy5ibf" path="res://Scripts/main_scene.gd" id="1_6l7je"]
+[ext_resource type="PackedScene" uid="uid://ckkqtcsxytigx" path="res://Scenes/telephone.tscn" id="2_jv6wh"]
+
+[node name="main scene" type="Node2D" unique_id=497576118 node_paths=PackedStringArray("label")]
+script = ExtResource("1_6l7je")
+label = NodePath("Label")
+
+[node name="Label" type="Label" parent="." unique_id=1075667092]
+offset_left = 397.0
+offset_top = 562.0
+offset_right = 557.0
+offset_bottom = 629.0
+theme_override_font_sizes/font_size = 48
+text = "Timer: "
+
+[node name="telephone" parent="." unique_id=551962276 instance=ExtResource("2_jv6wh")]

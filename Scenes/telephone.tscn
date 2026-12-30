@@ -1,0 +1,157 @@
+[gd_scene format=3 uid="uid://ckkqtcsxytigx"]
+
+[ext_resource type="Texture2D" uid="uid://ctqqceldgps3x" path="res://Sprites/icon.svg" id="1_2ynq2"]
+[ext_resource type="Script" uid="uid://hpkv1l00svnn" path="res://Scripts/telephone.gd" id="1_cgqs2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3yf53"]
+size = Vector2(421, 499)
+
+[node name="telephone" type="StaticBody2D" unique_id=551962276 node_paths=PackedStringArray("label", "number_text")]
+script = ExtResource("1_cgqs2")
+label = NodePath("Text")
+number_text = NodePath("Main Number")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=405804991]
+position = Vector2(549, 301)
+shape = SubResource("RectangleShape2D_3yf53")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=56578687]
+position = Vector2(548.5, 298.5)
+scale = Vector2(3.2578125, 3.8984375)
+texture = ExtResource("1_2ynq2")
+
+[node name="Button1" type="Button" parent="." unique_id=833710745]
+offset_left = 432.0
+offset_top = 72.0
+offset_right = 477.0
+offset_bottom = 168.0
+theme_override_font_sizes/font_size = 64
+text = "1"
+
+[node name="Button2" type="Button" parent="." unique_id=1152480440]
+offset_left = 534.0
+offset_top = 76.0
+offset_right = 579.0
+offset_bottom = 172.0
+theme_override_font_sizes/font_size = 64
+text = "2"
+
+[node name="Button3" type="Button" parent="." unique_id=87076038]
+offset_left = 633.0
+offset_top = 78.0
+offset_right = 678.0
+offset_bottom = 174.0
+theme_override_font_sizes/font_size = 64
+text = "3"
+
+[node name="Button4" type="Button" parent="." unique_id=1491800431]
+offset_left = 434.0
+offset_top = 198.0
+offset_right = 479.0
+offset_bottom = 294.0
+theme_override_font_sizes/font_size = 64
+text = "4"
+
+[node name="Button5" type="Button" parent="." unique_id=1235885227]
+offset_left = 528.0
+offset_top = 198.0
+offset_right = 573.0
+offset_bottom = 294.0
+theme_override_font_sizes/font_size = 64
+text = "5"
+
+[node name="Button6" type="Button" parent="." unique_id=1848292992]
+offset_left = 629.0
+offset_top = 197.0
+offset_right = 674.0
+offset_bottom = 293.0
+theme_override_font_sizes/font_size = 64
+text = "6"
+
+[node name="Button7" type="Button" parent="." unique_id=2074206543]
+offset_left = 435.0
+offset_top = 310.0
+offset_right = 480.0
+offset_bottom = 406.0
+theme_override_font_sizes/font_size = 64
+text = "7"
+
+[node name="Button8" type="Button" parent="." unique_id=727208987]
+offset_left = 527.0
+offset_top = 304.0
+offset_right = 572.0
+offset_bottom = 418.0
+theme_override_font_sizes/font_size = 64
+text = "8"
+
+[node name="Button9" type="Button" parent="." unique_id=1733738266]
+offset_left = 627.0
+offset_top = 314.0
+offset_right = 672.0
+offset_bottom = 410.0
+theme_override_font_sizes/font_size = 64
+text = "9"
+
+[node name="Button0" type="Button" parent="." unique_id=1162457164]
+offset_left = 523.0
+offset_top = 432.0
+offset_right = 568.0
+offset_bottom = 528.0
+theme_override_font_sizes/font_size = 64
+text = "0"
+
+[node name="Call Button" type="Button" parent="." unique_id=370295662]
+offset_left = 626.0
+offset_top = 433.0
+offset_right = 671.0
+offset_bottom = 529.0
+theme_override_font_sizes/font_size = 64
+text = "*"
+
+[node name="Useless Button" type="Button" parent="." unique_id=400328007]
+offset_left = 430.0
+offset_top = 429.0
+offset_right = 475.0
+offset_bottom = 525.0
+theme_override_font_sizes/font_size = 64
+text = "#"
+
+[node name="Text" type="Label" parent="." unique_id=1239026246]
+offset_left = 768.0
+offset_top = 202.0
+offset_right = 1152.0
+offset_bottom = 343.0
+theme_override_font_sizes/font_size = 32
+text = "
+
+"
+horizontal_alignment = 1
+
+[node name="Number Dialed" type="Label" parent="." unique_id=484499788]
+offset_left = 893.0
+offset_top = 168.0
+offset_right = 1019.0
+offset_bottom = 191.0
+text = "Number Dialed: "
+horizontal_alignment = 1
+
+[node name="Main Number" type="Label" parent="." unique_id=500384950]
+offset_left = 922.0
+offset_top = 131.0
+offset_right = 995.0
+offset_bottom = 154.0
+text = "Number: "
+horizontal_alignment = 1
+
+[connection signal="pressed" from="Button1" to="." method="_on_button_1_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="Button5" to="." method="_on_button_5_pressed"]
+[connection signal="pressed" from="Button6" to="." method="_on_button_6_pressed"]
+[connection signal="pressed" from="Button7" to="." method="_on_button_7_pressed"]
+[connection signal="pressed" from="Button8" to="." method="_on_button_8_pressed"]
+[connection signal="pressed" from="Button9" to="." method="_on_button_9_pressed"]
+[connection signal="pressed" from="Button0" to="." method="_on_button_0_pressed"]
+[connection signal="pressed" from="Call Button" to="." method="_on_call_button_pressed"]
+[connection signal="pressed" from="Useless Button" to="." method="_on_useless_button_pressed"]

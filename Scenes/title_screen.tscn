@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bc38571j3v7ia"]
+
+[ext_resource type="Script" uid="uid://bgilwbuhlae5n" path="res://Scripts/title_screen.gd" id="1_klylv"]
+
+[node name="title screen" type="Node2D" unique_id=1168811158]
+script = ExtResource("1_klylv")
+
+[node name="Label" type="Label" parent="." unique_id=296313908]
+offset_left = 306.0
+offset_top = 118.0
+offset_right = 861.0
+offset_bottom = 206.0
+theme_override_font_sizes/font_size = 64
+text = "Dial that Number!"
+
+[node name="Button" type="Button" parent="." unique_id=779466582]
+offset_left = 459.0
+offset_top = 387.0
+offset_right = 666.0
+offset_bottom = 440.0
+theme_override_font_sizes/font_size = 32
+text = "Start Dialing!"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
